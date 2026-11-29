@@ -1,22 +1,2 @@
 [
-  {
-    "Id": 1,
-    "Name": "Ollama",
-    "Type": 1,
-    "Url": "http://localhost:11434",
-    "ApiKey": "",
-    "IsLocal": true,
-    "Model": "hf.co/purdue-ie336/qwen2.5-3b-instruct-GGUF:Q4_K_M",
-    "IsActive": false
-  },
-  {
-    "Id": 2,
-    "Name": "Openrouter",
-    "Type": 1,
-    "Url": "https://openrouter.ai/api",
-    "ApiKey": "",
-    "IsLocal": false,
-    "Model": "openrouter/free",
-    "IsActive": true
-  }
 ]
